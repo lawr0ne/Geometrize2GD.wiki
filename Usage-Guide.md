@@ -1,4 +1,4 @@
-### Valid from update v1.0.0
+Valid from the update v1.0.0
 
 ## Converting our image to **.json** file.
 
